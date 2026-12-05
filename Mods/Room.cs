@@ -4,6 +4,7 @@ using Photon.Pun;
 using Photon.Realtime;
 using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Text;
 using TMPro;
 using UnityEngine;
@@ -18,6 +19,18 @@ namespace Breeze.Mods
             if (!PhotonNetwork.InRoom) return;
             room = PhotonNetwork.CurrentRoom.Name;
             Main.GetIndex("SaveRoom:").overlapText = room;
+        }
+        public static string path = "Breeze/OwnPlayerID.txt";
+        public static void SaveOwnId()
+        {
+            if (!File.Exists(path))
+            {
+                File.Create(path);
+            }
+            else if (string.IsNullOrEmpty(path))
+            {
+                File.WriteAllText(path, "Player ID: " + PhotonNetwork.LocalPlayer.UserId);
+            }
         }
         public static void JoinSavedRoom()
         {

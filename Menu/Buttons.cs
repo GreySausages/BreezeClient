@@ -78,11 +78,7 @@ namespace Breeze.Menu
             },
             new ButtonInfo[] { // Overpowered/Exploits [7]
                 new ButtonInfo { buttonText = "Return to Main", method =() => buttonsType = 0, isTogglable = false },
-                new ButtonInfo { buttonText = "Lag Gun [UND]", method =() => Advantages.LagGun(0.5f, 240), isTogglable = true },
-                new ButtonInfo { buttonText = "Lag All [UND]", method =() => Advantages.LagAll(0.5f, 240), isTogglable = true },
-                new ButtonInfo { buttonText = "Stutter Gun [UND]", method =() => Advantages.LagGun(11f, 3500), isTogglable = true },
-                new ButtonInfo { buttonText = "Stutter All [UND]", method =() => Advantages.LagAll(11f, 3500), isTogglable = true },
-                new ButtonInfo { buttonText = "Snowball Fling", method =() => Projectiles.SnowballFlingGun(), isTogglable = true },
+                new ButtonInfo { buttonText = "Snowball Fling (W?)", method =() => Projectiles.SnowballFlingGun(), isTogglable = true },
             },
             new ButtonInfo[] { // Fun/Misc [8]
                 new ButtonInfo { buttonText = "Return to Main", method =() => buttonsType = 0, isTogglable = false },

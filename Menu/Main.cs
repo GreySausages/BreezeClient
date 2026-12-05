@@ -28,8 +28,8 @@ namespace Breeze.Menu
             try
             {
                 bool toOpen = ControllerInputPoller.instance.leftControllerSecondaryButton;
-                triggerDownR = ControllerInputPoller.instance.rightControllerTriggerButton;
-                gripDownR = ControllerInputPoller.instance.rightGrab;
+                triggerDownR = ControllerInputPoller.instance.rightControllerTriggerButton || Mouse.current.leftButton.isPressed;
+                gripDownR = ControllerInputPoller.instance.rightGrab || Mouse.current.rightButton.isPressed;
                 bool keyboardOpen = UnityInput.Current.GetKey(KeyCode.LeftAlt);
 
                 if (menu == null)
