@@ -88,6 +88,7 @@ namespace Breeze.Menu
             new ButtonInfo[] { // Parter_Menus [9]
                 new ButtonInfo { buttonText = "Retrurn to Main", method =() => buttonsType = 0, isTogglable = false },
                 new ButtonInfo { buttonText = "Load Genesis", method =() => Mod_Loading.LoadGenesis(), isTogglable = false },
+                new ButtonInfo { buttonText = "Load Genesis Reborn", method =() => Mod_Loading.LoadGenesisReborn(), isTogglable = false },
             },
         };
     }
